@@ -1,0 +1,19 @@
+# requirements.txt — Grover's Quantum Search Algorithm
+# Install with: pip install -r requirements.txt
+
+# Core quantum computing
+qiskit>=1.0.0
+qiskit-aer>=0.14.0
+
+# Numerics & visualization
+numpy>=1.26.0
+matplotlib>=3.8.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Optional: Jupyter notebook support
+# jupyter>=1.0.0
+# ipython>=8.0.0
+# pylatexenc>=2.10
